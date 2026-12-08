@@ -1,4 +1,4 @@
- [Configuration]
+[Configuration]
 MiscAlwaysShowTabs=FALSE
 MiscBell=FALSE
 MiscBellUrgent=FALSE
@@ -27,6 +27,7 @@ MiscNewTabAdjacent=FALSE
 MiscSearchDialogOpacity=100
 MiscShowUnsafePasteDialog=TRUE
 ScrollingOnKeystroke=FALSE
-FontName=Iosevka Light Extended 12
+FontUseSystem=FALSE
+FontName=Iosevka Light 12
 ColorUseTheme=TRUE
 
